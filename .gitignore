@@ -1,0 +1,30 @@
+# Local game / user files
+SavedVariables/
+WTF/
+Logs/
+*.lua.bak
+*.bak
+*.log
+
+# Private development artifacts (do not commit)
+*-dev.zip
+*.zip
+EverEmbers/Debug.lua
+EverEmbers/DEVELOPMENT_*
+EverEmbers/UPDATE_*.txt
+EverEmbers/INTEGRATION_QA_*.txt
+EverEmbers/*_RESEARCH.tsv
+EverEmbers/GOSSIP_AUDIT.tsv
+EverEmbers/RESEARCH_NOTES.txt
+EverEmbers/VOICE_BATCH_*.txt
+EverEmbers/EverEmbers_Design_Backlog.txt
+*.local
+.env
+.env.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
